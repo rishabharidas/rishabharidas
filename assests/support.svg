@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="62" viewBox="0 0 840 62" fill="none">
-  <path d="M 1 0 H 839 V 49 A 12 12 0 0 1 827 61 H 13 A 12 12 0 0 1 1 49 V 0 Z" fill="#0d1117"/>
-  <path d="M 1 0 V 49 A 12 12 0 0 0 13 61 H 827 A 12 12 0 0 0 839 49 V 0" stroke="#30363d" stroke-width="1.5" fill="none"/>
+  <path d="M 1 0 H 839 V 55 A 6 6 0 0 1 833 61 H 7 A 6 6 0 0 1 1 55 V 0 Z" fill="#0d1117"/>
+  <path d="M 1 0 V 55 A 6 6 0 0 0 7 61 H 833 A 6 6 0 0 0 839 55 V 0" stroke="#30363d" stroke-width="1.5" fill="none"/>
 
   <!-- Dashed Divider -->
   <line x1="24" y1="1" x2="816" y2="1" stroke="#30363d" stroke-width="1.2" stroke-dasharray="5,5"/>
